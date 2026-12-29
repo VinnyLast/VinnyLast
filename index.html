@@ -372,6 +372,113 @@
       .demo-badge{margin-left:auto}
     }
 
+    /* FESTA demo (inscrição, lista, portaria) */
+    .app.festa{grid-template-rows:auto 1fr;background:#0b0b0d;--f:#f4c400;--f2:#15151a;--f3:#1e1e26;--fb:#2a2a33}
+    .fe-top{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--fb);background:#0f0f12;flex-wrap:wrap}
+    .fe-brand{font-family:var(--font-head);font-weight:700;font-size:13px;letter-spacing:.04em;color:var(--f);margin-right:auto;white-space:nowrap}
+    .fe-tabs{display:flex;gap:4px;padding:3px;border-radius:12px;background:var(--f2);border:1px solid var(--fb)}
+    .fe-tab{display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:9px;border:0;background:transparent;color:#b9b9c1;font-weight:700;cursor:pointer;white-space:nowrap;transition:background-color .2s,color .2s}
+    .fe-tab i{font-size:15px}
+    .fe-tab.on{background:var(--f);color:#111}
+    .fe-body{overflow:auto;padding:16px;min-height:0}
+    .fe-card{max-width:420px;margin:0 auto;background:var(--f2);border:1px solid var(--fb);border-radius:16px;padding:18px}
+    .fe-eyebrow{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--f)}
+    .fe-title{font-family:var(--font-head);font-size:20px;font-weight:700;line-height:1.15;margin:6px 0 4px}
+    .fe-meta{display:flex;gap:12px;flex-wrap:wrap;color:#b9b9c1;font-size:11.5px;margin-bottom:14px}
+    .fe-meta b{color:#f5f5f7;font-weight:700}
+    .fe-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px}
+    .fe-field label{font-size:11px;font-weight:700;color:#b9b9c1}
+    .fe-field input{padding:10px 12px;border-radius:10px;border:1px solid var(--fb);background:#0f0f12;color:#f5f5f7;font:inherit;outline:none}
+    .fe-field input:focus{border-color:var(--f)}
+    .fe-check{display:flex;gap:8px;align-items:flex-start;font-size:11.5px;color:#b9b9c1;margin:4px 0 10px;cursor:pointer}
+    .fe-check input{accent-color:var(--f);margin-top:2px}
+    .fe-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 16px;border-radius:10px;border:0;background:var(--f);color:#111!important;font-weight:800;cursor:pointer;transition:filter .2s}
+    .fe-btn:hover{filter:brightness(1.08)}
+    .fe-btn.ghost{background:transparent;border:1px solid var(--fb);color:#f5f5f7!important}
+    .fe-btn.wide{width:100%}
+    .fe-err{color:#ff8a7a;font-size:11.5px;margin:-2px 0 8px;min-height:1em}
+    .fe-ok{text-align:center;padding:10px 4px}
+    .fe-ok i.big{font-size:40px;color:var(--f)}
+    .fe-ok h4{font-family:var(--font-head);font-size:16px;margin:8px 0 4px}
+    .fe-ok p{color:#b9b9c1;margin-bottom:14px}
+    .fe-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+    .fe-kpi{background:var(--f2);border:1px solid var(--fb);border-radius:12px;padding:9px 11px;min-width:0}
+    .fe-kpi small{display:block;font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8c8c96}
+    .fe-kpi b{font-family:var(--font-head);font-size:19px}
+    .fe-kpi.y b{color:var(--f)}
+    .fe-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+    .fe-tools input{flex:1 1 160px;min-width:0;padding:8px 12px;border-radius:10px;border:1px solid var(--fb);background:#0f0f12;color:#f5f5f7;font:inherit;outline:none}
+    .fe-chip{padding:6px 11px;border-radius:20px;border:1px solid var(--fb);background:transparent;color:#b9b9c1;font-weight:700;cursor:pointer}
+    .fe-chip.on{background:var(--f);border-color:var(--f);color:#111}
+    .fe-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--fb);border-radius:12px;background:var(--f2);margin-bottom:6px}
+    .fe-row .av{background:rgb(244 196 0 / .14);color:var(--f)}
+    .fe-row .tx{flex:1;min-width:0;display:flex;flex-direction:column}
+    .fe-row .tx b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .fe-row .tx small{color:#8c8c96}
+    .fe-st{padding:2px 9px;border-radius:20px;font-size:10.5px;font-weight:800;white-space:nowrap}
+    .fe-st.pend{background:#3b2f12;color:#e6b84d}.fe-st.apr{background:#103426;color:#4fd1a0}.fe-st.in{background:#16274a;color:#7fa7ff}
+    .fe-mini{padding:6px 10px;border-radius:8px;border:1px solid var(--fb);background:#0f0f12;color:#f5f5f7;font-weight:700;cursor:pointer;white-space:nowrap}
+    .fe-mini.y{background:var(--f);border-color:var(--f);color:#111}
+    .fe-empty{text-align:center;color:#8c8c96;padding:24px}
+    .fe-ticket{max-width:300px;margin:0 auto;background:#f5f5f7;color:#111;border-radius:16px;overflow:hidden;animation:swapIn .35s ease both}
+    .fe-ticket .tk-top{background:var(--f);padding:12px 14px}
+    .fe-ticket .tk-top small{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .fe-ticket .tk-top b{font-family:var(--font-head);font-size:15px}
+    .fe-ticket .tk-qr{display:flex;justify-content:center;padding:14px}
+    .fe-ticket .tk-qr svg{width:150px;height:150px}
+    .fe-ticket .tk-foot{border-top:2px dashed #c9c9cf;padding:10px 14px;display:flex;justify-content:space-between;font-size:11px;font-weight:700}
+    .fe-wa{display:flex;align-items:center;gap:6px;justify-content:center;color:#4fd1a0;font-size:11.5px;margin:10px 0 0}
+    .fe-gate{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+    .fe-scan{position:relative;aspect-ratio:1/1;max-width:260px;width:100%;margin:0 auto;border-radius:18px;background:radial-gradient(circle at 50% 40%,#22222a,#0b0b0d);overflow:hidden;border:1px solid var(--fb)}
+    .fe-scan::before{content:"";position:absolute;inset:16%;border-radius:12px;background:linear-gradient(var(--f),var(--f)) 0 0/22px 3px no-repeat,linear-gradient(var(--f),var(--f)) 0 0/3px 22px no-repeat,linear-gradient(var(--f),var(--f)) 100% 0/22px 3px no-repeat,linear-gradient(var(--f),var(--f)) 100% 0/3px 22px no-repeat,linear-gradient(var(--f),var(--f)) 0 100%/22px 3px no-repeat,linear-gradient(var(--f),var(--f)) 0 100%/3px 22px no-repeat,linear-gradient(var(--f),var(--f)) 100% 100%/22px 3px no-repeat,linear-gradient(var(--f),var(--f)) 100% 100%/3px 22px no-repeat}
+    .fe-scan .line{position:absolute;left:18%;right:18%;top:18%;height:2px;background:var(--f);box-shadow:0 0 12px var(--f);animation:scanLine 2.2s var(--ease-in-out) infinite alternate}
+    @keyframes scanLine{to{transform:translateY(calc(var(--h,160px)))}}
+    .fe-scan .qr{position:absolute;inset:24%;opacity:0;transform:scale(.92);transition:opacity .25s ease,transform .35s var(--ease-out)}
+    .fe-scan.reading .qr{opacity:1;transform:none}
+    .fe-scan .qr svg{width:100%;height:100%}
+    .fe-scan.res-ok{box-shadow:0 0 0 3px #22c55e inset}.fe-scan.res-dup{box-shadow:0 0 0 3px #e6b84d inset}.fe-scan.res-bad{box-shadow:0 0 0 3px #ff6b6b inset}
+    .fe-result{border-radius:14px;padding:12px 14px;margin-top:12px;border:1px solid var(--fb);background:var(--f2);min-height:64px;display:flex;gap:10px;align-items:center}
+    .fe-result i{font-size:26px}
+    .fe-result b{display:block}
+    .fe-result small{color:#b9b9c1}
+    .fe-result.ok{border-color:#22c55e;background:#22c55e14}.fe-result.ok i{color:#22c55e}
+    .fe-result.dup{border-color:#e6b84d;background:#e6b84d14}.fe-result.dup i{color:#e6b84d}
+    .fe-result.bad{border-color:#ff6b6b;background:#ff6b6b14}.fe-result.bad i{color:#ff6b6b}
+    .fe-pick{display:flex;flex-direction:column;gap:6px}
+    .fe-pick h5{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8c8c96;margin:0 0 2px}
+    .fe-pick button{display:flex;align-items:center;gap:8px;text-align:left;padding:8px 10px;border-radius:10px;border:1px solid var(--fb);background:var(--f2);color:#f5f5f7;cursor:pointer;font-weight:600;transition:border-color .2s}
+    .fe-pick button:hover{border-color:var(--f)}
+    .fe-pick button i{color:var(--f)}
+    .fe-pick .bad i{color:#ff6b6b}
+    .fe-count{font-size:12px;color:#b9b9c1;margin-top:8px}
+    .fe-count b{color:var(--f)}
+    @media(max-width:760px){
+      .fe-top{padding:8px 10px}
+      .fe-brand{display:none}
+      .fe-tabs{width:100%}
+      .fe-tab{flex:1;justify-content:center;padding:8px 6px}
+      .fe-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .fe-gate{grid-template-columns:1fr}
+      .fe-scan{max-width:200px}
+      .fe-row{flex-wrap:wrap}
+    }
+
+    /* WHATSAPP highlight */
+    .wa-card{display:flex;align-items:center;gap:14px;max-width:440px;margin:0 auto 16px;padding:16px 18px;border-radius:18px;background:linear-gradient(135deg,#1fae55,#128c4b);color:#fff!important;text-align:left;box-shadow:0 18px 40px -16px #25d36699;transition:transform .2s var(--ease-out),box-shadow .2s ease}
+    .wa-card .wa-ic{width:48px;height:48px;border-radius:14px;background:#ffffff22;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0}
+    .wa-card .wa-tx{flex:1;min-width:0;display:flex;flex-direction:column}
+    .wa-card .wa-tx small{font-size:12px;opacity:.85;font-weight:600}
+    .wa-card .wa-tx b{font-family:var(--font-head);font-size:20px;letter-spacing:.01em}
+    .wa-card .wa-go{font-size:20px;transition:transform .2s var(--ease-out)}
+    @media (hover:hover) and (pointer:fine){.wa-card:hover{transform:translateY(-2px);box-shadow:0 24px 48px -18px #25d366b3}.wa-card:hover .wa-go{transform:translateX(3px)}}
+    .wa-card:active{transform:scale(.98)}
+    .wa-float{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:90;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff!important;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 12px 30px -8px #25d36699,0 0 0 0 #25d36655;transition:transform .3s var(--ease-out),opacity .25s ease;animation:waPulse 2.8s ease-out 3s infinite}
+    .wa-float.hide{opacity:0;transform:scale(.8) translateY(12px);pointer-events:none}
+    html.intro .wa-float{opacity:0}
+    @media (hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.06)}}
+    @keyframes waPulse{0%{box-shadow:0 12px 30px -8px #25d36699,0 0 0 0 #25d36666}70%{box-shadow:0 12px 30px -8px #25d36699,0 0 0 14px #25d36600}100%{box-shadow:0 12px 30px -8px #25d36699,0 0 0 0 #25d36600}}
+    @media(prefers-reduced-motion:reduce){.wa-float{animation:none}.fe-scan .line{animation:none}}
+
     /* MORE */
     .more-toggle{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px;border-radius:var(--radius);border:1px solid var(--border2);background:transparent;color:var(--text);font-size:13.5px;font-weight:600;cursor:pointer;font-family:inherit;transition:all .2s}
     .more-toggle:hover{color:var(--gold);border-color:var(--gold);background:var(--gold-dim)}
@@ -736,8 +843,13 @@
     <div class="section-label" id="label-contact">contato</div>
     <h2 id="contact-h3">Vamos trabalhar juntos?</h2>
     <p id="contact-p">Disponível para projetos, consultorias e automações.</p>
+    <a class="wa-card" id="wa-card" href="https://wa.me/5575981080660?text=Ol%C3%A1%2C%20Marcos!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">
+      <span class="wa-ic"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></span>
+      <span class="wa-tx"><small id="wa-label">Fale comigo no WhatsApp</small><b>(75) 98108-0660</b></span>
+      <i class="ti ti-arrow-right wa-go" aria-hidden="true"></i>
+    </a>
     <div class="contact-links">
-      <a class="contact-link primary" href="mailto:marcos@hvsn.com.br" id="email-link">
+      <a class="contact-link" href="mailto:marcos@hvsn.com.br" id="email-link">
         <i class="ti ti-mail" aria-hidden="true"></i><span id="cl-email">E-mail</span>
       </a>
       <a class="contact-link" href="https://github.com/VinnyLast" target="_blank" rel="noopener">
@@ -750,6 +862,7 @@
   </div>
 </section>
 
+<a class="wa-float" id="wa-float" href="https://wa.me/5575981080660?text=Ol%C3%A1%2C%20Marcos!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="WhatsApp (75) 98108-0660"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></a>
 <footer id="footer-text">Construído por Marcos Vinicius · hvsn.com.br</footer>
 
 <script>
@@ -797,7 +910,7 @@ const T = {
     labelProjects:"projetos",h2Projects:"O que foi construído",
     labelContact:"contato",
     contactH3:"Vamos trabalhar juntos?",contactP:"Disponível para projetos, consultorias e automações.",
-    clEmail:"E-mail",footer:"Construído por Marcos Vinicius · hvsn.com.br",
+    clEmail:"E-mail",waLabel:"Fale comigo no WhatsApp",waMsg:"Olá, Marcos! Vi seu portfólio e quero conversar sobre um projeto.",footer:"Construído por Marcos Vinicius · hvsn.com.br",
     navAbout:"Sobre",navProjects:"Projetos",navContact:"Contato",
     smallLabel:"Outros projetos entregues",
     stage:{
@@ -839,7 +952,7 @@ const T = {
     labelProjects:"projects",h2Projects:"What's been built",
     labelContact:"contact",
     contactH3:"Want to work together?",contactP:"Available for projects, consulting and automations.",
-    clEmail:"Email",footer:"Built by Marcos Vinicius · hvsn.com.br",
+    clEmail:"Email",waLabel:"Message me on WhatsApp",waMsg:"Hi Marcos! I saw your portfolio and would like to talk about a project.",footer:"Built by Marcos Vinicius · hvsn.com.br",
     navAbout:"About",navProjects:"Projects",navContact:"Contact",
     smallLabel:"Other delivered projects",
     stage:{
@@ -942,6 +1055,16 @@ const sites = {
      tags:[{t:"Cliente",c:"amber"},{t:"Site institucional",c:"blue"},{t:"No ar",c:"teal"}],
      desc:"Site institucional para empresa de rastreamento veicular, focado em conversão via WhatsApp, com mapa de cobertura, planos e depoimentos.",
      stack:["HTML","CSS","JavaScript","Nginx","SSL"]},
+    {tab:"AVSEG Festa",name:"Confraternização AVSEG",host:"avsegfesta.hvsn.com.br",url:"https://avsegfesta.hvsn.com.br/",
+     desktop:"assets/img/sites/festa-desktop.jpg",mobile:"assets/img/sites/festa-mobile.jpg",
+     tags:[{t:"Cliente",c:"amber"},{t:"Evento",c:"blue"},{t:"No ar",c:"teal"}],
+     desc:"Convite digital com contagem regressiva, inscrição com acompanhante e regras do evento. O QR code de entrada chega pelo WhatsApp depois da aprovação.",
+     stack:["HTML","CSS","JavaScript","Node.js","WhatsApp"]},
+    {tab:"Viola Doceria",name:"Viola Doceria Artesanal",host:"",url:null,
+     desktop:"assets/img/sites/viola-desktop.jpg",mobile:"assets/img/sites/viola-mobile.jpg",
+     tags:[{t:"Cliente",c:"amber"},{t:"Loja",c:"blue"},{t:"WhatsApp",c:"gray"}],
+     desc:"Site de doceria artesanal com cardápio de cookies e palhas italianas, montagem da caixa e pedido direto pelo WhatsApp.",
+     stack:["HTML","CSS","JavaScript","WhatsApp"]},
     {tab:"LOPES Therapy",name:"LOPES Therapy",host:"",url:null,
      desktop:"assets/img/sites/lopes-desktop.jpg",mobile:"assets/img/sites/lopes-mobile.jpg",
      tags:[{t:"Site institucional",c:"blue"},{t:"Agendamento",c:"teal"},{t:"WhatsApp",c:"gray"}],
@@ -954,6 +1077,16 @@ const sites = {
      tags:[{t:"Client",c:"amber"},{t:"Marketing site",c:"blue"},{t:"Live",c:"teal"}],
      desc:"Marketing site for a vehicle tracking company, built to convert through WhatsApp, with a coverage map, plans and testimonials.",
      stack:["HTML","CSS","JavaScript","Nginx","SSL"]},
+    {tab:"AVSEG Festa",name:"AVSEG year-end party",host:"avsegfesta.hvsn.com.br",url:"https://avsegfesta.hvsn.com.br/",
+     desktop:"assets/img/sites/festa-desktop.jpg",mobile:"assets/img/sites/festa-mobile.jpg",
+     tags:[{t:"Client",c:"amber"},{t:"Event",c:"blue"},{t:"Live",c:"teal"}],
+     desc:"Digital invitation with a countdown, sign-up with a plus-one and the event rules. The entry QR code is sent on WhatsApp after approval.",
+     stack:["HTML","CSS","JavaScript","Node.js","WhatsApp"]},
+    {tab:"Viola Doceria",name:"Viola artisan sweets",host:"",url:null,
+     desktop:"assets/img/sites/viola-desktop.jpg",mobile:"assets/img/sites/viola-mobile.jpg",
+     tags:[{t:"Client",c:"amber"},{t:"Shop",c:"blue"},{t:"WhatsApp",c:"gray"}],
+     desc:"Website for an artisan sweet shop with a cookie and brigadeiro-bar menu, a build-your-box flow and ordering straight through WhatsApp.",
+     stack:["HTML","CSS","JavaScript","WhatsApp"]},
     {tab:"LOPES Therapy",name:"LOPES Therapy",host:"",url:null,
      desktop:"assets/img/sites/lopes-desktop.jpg",mobile:"assets/img/sites/lopes-mobile.jpg",
      tags:[{t:"Marketing site",c:"blue"},{t:"Booking",c:"teal"},{t:"WhatsApp",c:"gray"}],
@@ -971,7 +1104,11 @@ const systems = {
     {tab:"AVSEG Chat",name:"AVSEG Chat",host:"chat.demo",
      tags:[{t:"Realtime",c:"teal"},{t:"Painel interno",c:"gray"},{t:"Socket.io",c:"blue"}],
      desc:"Painel proprietário de atendimento humano estilo WhatsApp, que substituiu o Chatwoot. Experimente: assuma uma conversa aguardando, responda ao cliente e finalize.",
-     stack:["Node.js","Socket.io","Vanilla JS","PostgreSQL","Nginx"]}
+     stack:["Node.js","Socket.io","Vanilla JS","PostgreSQL","Nginx"]},
+    {tab:"Festa · QR Code",name:"Inscrições e portaria com QR Code",host:"festa.demo",
+     tags:[{t:"Cliente",c:"amber"},{t:"Eventos",c:"teal"},{t:"QR Code",c:"blue"}],
+     desc:"Sistema do evento AVSEG: inscrição do convidado, aprovação na lista, QR code enviado pelo WhatsApp e leitura na portaria, que barra QR repetido ou inválido. Experimente: inscreva-se, aprove na Lista e leia o QR na Portaria.",
+     stack:["Node.js","Express","PostgreSQL","WhatsApp Cloud API","QR Code"]}
   ],
   en:[
     {tab:"Route System",name:"Route management system for a freight company",host:"rotas.demo",
@@ -981,7 +1118,11 @@ const systems = {
     {tab:"AVSEG Chat",name:"AVSEG Chat",host:"chat.demo",
      tags:[{t:"Realtime",c:"teal"},{t:"Internal panel",c:"gray"},{t:"Socket.io",c:"blue"}],
      desc:"Proprietary WhatsApp-style human support panel that replaced Chatwoot. Try it: take a waiting conversation, reply to the customer and close it.",
-     stack:["Node.js","Socket.io","Vanilla JS","PostgreSQL","Nginx"]}
+     stack:["Node.js","Socket.io","Vanilla JS","PostgreSQL","Nginx"]},
+    {tab:"Party · QR Code",name:"Event sign-up and QR code check-in",host:"festa.demo",
+     tags:[{t:"Client",c:"amber"},{t:"Events",c:"teal"},{t:"QR Code",c:"blue"}],
+     desc:"AVSEG event system: guest sign-up, approval on the list, a QR code sent on WhatsApp and check-in at the door, which blocks repeated or invalid codes. Try it: sign up, approve on the List and scan the QR at the Door.",
+     stack:["Node.js","Express","PostgreSQL","WhatsApp Cloud API","QR Code"]}
   ]
 };
 
@@ -1007,6 +1148,9 @@ function setLang(l){
   document.getElementById('contact-h3').textContent=t.contactH3;
   document.getElementById('contact-p').textContent=t.contactP;
   document.getElementById('cl-email').textContent=t.clEmail;
+  document.getElementById('wa-label').textContent=t.waLabel;
+  const waHref='https://wa.me/5575981080660?text='+encodeURIComponent(t.waMsg);
+  document.getElementById('wa-card').href=waHref;document.getElementById('wa-float').href=waHref;
   document.getElementById('footer-text').textContent=t.footer;
   document.getElementById('nav-about').textContent=t.navAbout;
   document.getElementById('nav-projects').textContent=t.navProjects;
@@ -1301,6 +1445,119 @@ function chClick(e){
   else if(tp){const i=byId('ch-input');if(i&&!i.disabled){i.value=tp.dataset.tpl;i.focus()}}
 }
 
+/* ---------- Festa: inscrição, lista e portaria ---------- */
+const FE={
+  view:'insc',filter:'all',q:'',sent:null,ticket:null,last:null,scanning:false,seq:5,
+  guests:[
+    {id:1,n:'Ana Beatriz Souza',p:'(75) 9••••-2210',plus:'Rafael Souza',s:'apr',code:'AV-7Q2K',at:null},
+    {id:2,n:'Carlos Henrique Lima',p:'(75) 9••••-4471',plus:null,s:'in',code:'AV-3M8D',at:'15:12'},
+    {id:3,n:'Juliana Prado',p:'(71) 9••••-0938',plus:null,s:'pend',code:null,at:null},
+    {id:4,n:'Roberto Almeida',p:'(75) 9••••-6602',plus:'Fernanda Almeida',s:'apr',code:'AV-9T4H',at:null}
+  ]
+};
+const FE_ST={pend:['Pendente','pend'],apr:['Aprovado','apr'],in:['Entrou','in']};
+const feNow=()=>new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+function feCode(){const a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let c='AV-';for(let i=0;i<4;i++)c+=a[Math.floor(Math.random()*a.length)];return c}
+function feQR(code,dark='#111'){
+  const N=21;let h=0;for(const ch of code)h=(h*31+ch.charCodeAt(0))>>>0;
+  const rnd=()=>{h^=h<<13;h>>>=0;h^=h>>17;h^=h<<5;h>>>=0;return h/4294967296};
+  const finder=(x,y)=>(x<7&&y<7)||(x>=N-7&&y<7)||(x<7&&y>=N-7);
+  let r='';
+  for(let y=0;y<N;y++)for(let x=0;x<N;x++){if(!finder(x,y)&&rnd()>.52)r+='M'+x+' '+y+'h1v1h-1z';}
+  const f=(x,y)=>'M'+x+' '+y+'h7v7h-7z M'+(x+1)+' '+(y+1)+'v5h5v-5z M'+(x+2)+' '+(y+2)+'h3v3h-3z';
+  return '<svg viewBox="-1 -1 23 23" aria-hidden="true"><rect x="-1" y="-1" width="23" height="23" fill="#fff"/><path fill="'+dark+'" fill-rule="evenodd" d="'+f(0,0)+' '+f(N-7,0)+' '+f(0,N-7)+' '+r+'"/></svg>';
+}
+function feTop(){
+  const tabs=[['insc','Inscrição','ti-forms'],['lista','Lista','ti-list-check'],['portaria','Portaria','ti-scan']];
+  return '<div class="fe-top"><div class="fe-brand">Confra AVSEG 2026</div><div class="fe-tabs">'+tabs.map(([k,l,ic])=>'<button class="fe-tab'+(FE.view===k?' on':'')+'" data-fev="'+k+'"><i class="ti '+ic+'"></i>'+l+'</button>').join('')+'</div></div>';
+}
+function feInsc(){
+  if(FE.sent){
+    const g=FE.guests.find(x=>x.id===FE.sent);
+    return '<div class="fe-card fe-ok"><i class="ti ti-circle-check big"></i><h4>Inscrição recebida</h4><p>'+esc(g?g.n.split(' ')[0]:'')+', você receberá seu QR code pelo WhatsApp após a aprovação.</p><button class="fe-btn" data-feact="golist"><i class="ti ti-list-check"></i>Aprovar na Lista</button> <button class="fe-btn ghost" data-feact="again">Nova inscrição</button></div>';
+  }
+  return '<form class="fe-card" id="fe-form" novalidate><div class="fe-eyebrow">Confraternização 2026</div><div class="fe-title">Garanta seu lugar</div><div class="fe-meta"><span><b>12 dez</b> · 15h</span><span>Esporte fino</span><span>Só para adultos</span></div>'
+   +'<div class="fe-field"><label for="fe-n">Nome completo</label><input id="fe-n" autocomplete="off" maxlength="60" placeholder="Ex.: Maria Oliveira"></div>'
+   +'<div class="fe-field"><label for="fe-p">WhatsApp, com DDD</label><input id="fe-p" inputmode="tel" autocomplete="off" maxlength="16" placeholder="(75) 99999-9999"></div>'
+   +'<label class="fe-check"><input type="checkbox" id="fe-plus"> Vou levar acompanhante</label>'
+   +'<div class="fe-field" id="fe-plus-f" hidden><label for="fe-pn">Nome do acompanhante</label><input id="fe-pn" autocomplete="off" maxlength="60"></div>'
+   +'<label class="fe-check"><input type="checkbox" id="fe-rules"> Li as regras do evento e autorizo o uso dos meus dados para a organização da festa.</label>'
+   +'<div class="fe-err" id="fe-err"></div><button class="fe-btn wide" type="submit"><i class="ti ti-send"></i>Enviar inscrição</button></form>';
+}
+function feLista(){
+  if(FE.ticket){
+    const g=FE.guests.find(x=>x.id===FE.ticket);
+    return '<div class="fe-ticket"><div class="tk-top"><small>Seu ingresso</small><b>'+esc(g.n)+'</b></div><div class="tk-qr">'+feQR(g.code)+'</div><div class="tk-foot"><span>'+g.code+'</span><span>'+(g.plus?'+1 acompanhante':'Individual')+'</span></div></div><p class="fe-wa"><i class="ti ti-brand-whatsapp"></i>Enviado para '+esc(g.p)+'</p><div style="text-align:center;margin-top:12px"><button class="fe-btn" data-feact="gogate"><i class="ti ti-scan"></i>Ler na Portaria</button> <button class="fe-btn ghost" data-feact="closetk">Voltar</button></div>';
+  }
+  const G=FE.guests, c=s=>G.filter(g=>g.s===s).length;
+  const ppl=G.reduce((a,g)=>a+1+(g.plus?1:0),0);
+  const kpis='<div class="fe-kpis"><div class="fe-kpi"><small>Inscritos</small><b>'+G.length+'</b></div><div class="fe-kpi"><small>Pessoas</small><b>'+ppl+'</b></div><div class="fe-kpi y"><small>Pendentes</small><b>'+c('pend')+'</b></div><div class="fe-kpi"><small>Entraram</small><b>'+c('in')+'</b></div></div>';
+  const chips=[['all','Todos'],['pend','Pendentes'],['apr','Aprovados'],['in','Entraram']].map(([k,l])=>'<button class="fe-chip'+(FE.filter===k?' on':'')+'" data-fef="'+k+'">'+l+'</button>').join('');
+  const q=FE.q.toLowerCase();
+  const list=G.filter(g=>(FE.filter==='all'||g.s===FE.filter)&&(!q||g.n.toLowerCase().includes(q))).sort((a,b)=>b.id-a.id);
+  const rows=list.length?list.map(g=>{
+    const act=g.s==='pend'?'<button class="fe-mini y" data-feapr="'+g.id+'">Aprovar</button>':'<button class="fe-mini" data-feqr="'+g.id+'"><i class="ti ti-qrcode"></i> QR</button>';
+    return '<div class="fe-row"><span class="av">'+esc(g.n[0])+'</span><span class="tx"><b>'+esc(g.n)+'</b><small>'+esc(g.p)+(g.plus?' · +1 '+esc(g.plus.split(' ')[0]):'')+(g.at?' · entrou '+g.at:'')+'</small></span><span class="fe-st '+FE_ST[g.s][1]+'">'+FE_ST[g.s][0]+'</span>'+act+'</div>';
+  }).join(''):'<p class="fe-empty">Ninguém por aqui.</p>';
+  return kpis+'<div class="fe-tools"><input id="fe-q" placeholder="Buscar convidado…" value="'+esc(FE.q)+'">'+chips+'</div>'+rows;
+}
+function fePortaria(){
+  const G=FE.guests, ok=G.filter(g=>g.code), inn=G.filter(g=>g.s==='in').length;
+  const r=FE.last;
+  const res=!r?'<div class="fe-result"><i class="ti ti-scan"></i><div><b>Aguardando leitura</b><small>Aponte a câmera para o QR do convidado</small></div></div>'
+    :r.k==='ok'?'<div class="fe-result ok"><i class="ti ti-circle-check"></i><div><b>Entrada liberada</b><small>'+esc(r.n)+(r.plus?' · com '+esc(r.plus.split(' ')[0]):'')+' · '+r.t+'</small></div></div>'
+    :r.k==='dup'?'<div class="fe-result dup"><i class="ti ti-alert-triangle"></i><div><b>QR já utilizado</b><small>'+esc(r.n)+' entrou às '+r.t+'</small></div></div>'
+    :'<div class="fe-result bad"><i class="ti ti-circle-x"></i><div><b>QR não reconhecido</b><small>Código fora da lista do evento</small></div></div>';
+  const picks=ok.map(g=>'<button data-fescan="'+g.id+'"><i class="ti ti-qrcode"></i>'+esc(g.n)+'</button>').join('')+'<button class="bad" data-fescan="x"><i class="ti ti-qrcode-off"></i>QR falso</button>';
+  const qr=r?(r.k==='bad'?feQR('FAKE-'+Math.random()):feQR(r.code)):'';
+  const cls=r?' res-'+r.k:'';
+  return '<div class="fe-gate"><div><div class="fe-scan'+(FE.scanning||r?' reading':'')+cls+'" id="fe-scan"><span class="line"></span><div class="qr">'+qr+'</div></div>'+res+'<p class="fe-count">Entraram <b>'+inn+'</b> de '+ok.length+' aprovados</p></div><div class="fe-pick"><h5>Simular leitura</h5>'+(ok.length?picks:'<p class="fe-empty">Aprove alguém na Lista primeiro.</p>')+'</div></div>';
+}
+function feRender(){
+  const app=byId('sys-app');
+  app.className='app festa';
+  app.innerHTML=feTop()+'<div class="fe-body">'+(FE.view==='insc'?feInsc():FE.view==='lista'?feLista():fePortaria())+'</div>';
+  const sc=byId('fe-scan');if(sc)sc.style.setProperty('--h',(sc.clientHeight*.64-2)+'px');
+}
+function feScan(id){
+  if(FE.scanning)return;
+  FE.scanning=true;FE.last=null;feRender();
+  setTimeout(()=>{
+    const g=FE.guests.find(x=>String(x.id)===String(id));
+    if(!g){FE.last={k:'bad'};}
+    else if(g.s==='in'){FE.last={k:'dup',n:g.n,t:g.at,code:g.code};}
+    else{g.s='in';g.at=feNow();FE.last={k:'ok',n:g.n,plus:g.plus,t:g.at,code:g.code};}
+    FE.scanning=false;if(sysIdx===2&&FE.view==='portaria')feRender();
+  },650);
+}
+function feClick(e){
+  const v=e.target.closest('[data-fev]'),f=e.target.closest('[data-fef]'),a=e.target.closest('[data-feapr]'),q=e.target.closest('[data-feqr]'),sc=e.target.closest('[data-fescan]'),act=e.target.closest('[data-feact]');
+  if(v){FE.view=v.dataset.fev;FE.ticket=null;if(FE.view!=='portaria')FE.last=null;feRender();}
+  else if(f){FE.filter=f.dataset.fef;feRender();}
+  else if(a){const g=FE.guests.find(x=>x.id===Number(a.dataset.feapr));g.s='apr';g.code=feCode();FE.ticket=g.id;feRender();}
+  else if(q){FE.ticket=Number(q.dataset.feqr);feRender();}
+  else if(sc){feScan(sc.dataset.fescan);}
+  else if(act){
+    const k=act.dataset.feact;
+    if(k==='golist'){FE.view='lista';FE.filter='pend';}
+    if(k==='again')FE.sent=null;
+    if(k==='gogate'){FE.view='portaria';FE.ticket=null;FE.last=null;}
+    if(k==='closetk')FE.ticket=null;
+    feRender();
+  }
+  else if(e.target.id==='fe-plus'){byId('fe-plus-f').hidden=!e.target.checked;}
+}
+function feSubmit(){
+  const n=byId('fe-n').value.trim(), p=byId('fe-p').value.replace(/\D/g,''), plus=byId('fe-plus').checked, pn=byId('fe-pn').value.trim(), rules=byId('fe-rules').checked, err=byId('fe-err');
+  if(n.split(/\s+/).length<2){err.textContent='Digite nome e sobrenome.';return}
+  if(p.length<10){err.textContent='Informe o WhatsApp com DDD.';return}
+  if(plus&&pn.split(/\s+/).length<2){err.textContent='Digite o nome completo do acompanhante.';return}
+  if(!rules){err.textContent='Confirme que leu as regras do evento.';return}
+  const id=FE.seq++;
+  FE.guests.push({id,n:n.replace(/\s+/g,' '),p:'('+p.slice(0,2)+') 9••••-'+p.slice(-4),plus:plus?pn:null,s:'pend',code:null,at:null});
+  FE.sent=id;feRender();
+}
+
 /* ---------- Caixa Sistemas ---------- */
 function setSystem(i){sysIdx=i;renderSystems()}
 function renderSystems(){
@@ -1310,17 +1567,20 @@ function renderSystems(){
   byId('sys-url').textContent=p.host;
   byId('sys-badge-long').textContent=st.badgeLong;byId('sys-badge-short').textContent=st.badgeShort;
   byId('sys-caption').innerHTML=`<div class="proj-tags">${p.tags.map(tag=>`<span class="tag ${tag.c}">${tag.t}</span>`).join('')}</div><div class="cap-title">${p.name}</div><div class="cap-desc">${p.desc}</div><div class="proj-stack" style="margin-top:4px">${p.stack.map(s=>`<span class="stack-pill">${s}</span>`).join('')}</div><div class="cap-note"><i class="ti ti-info-circle" aria-hidden="true"></i> ${st.sysNote}</div>`;
-  if(sysIdx===0)rtRender();else chRender();
+  if(sysIdx===0)rtRender();else if(sysIdx===1)chRender();else feRender();
 }
 function initSystems(){
   const win=byId('sys-window'), app=byId('sys-app');
   win.addEventListener('click',e=>{
     if(e.target.closest('#sys-app'))win.classList.add('touched');
     if(!e.target.closest('#sys-app'))return;
-    if(sysIdx===0)rtClick(e);else chClick(e);
+    if(sysIdx===0)rtClick(e);else if(sysIdx===1)chClick(e);else feClick(e);
   });
-  app.addEventListener('input',e=>{if(e.target.id==='ch-q'){CH.q=e.target.value;chList()}});
-  app.addEventListener('submit',e=>{e.preventDefault();if(sysIdx===1)chSend()});
+  app.addEventListener('input',e=>{
+    if(e.target.id==='ch-q'){CH.q=e.target.value;chList()}
+    if(e.target.id==='fe-q'){FE.q=e.target.value;const pos=e.target.selectionStart;feRender();const i=byId('fe-q');i.focus();i.setSelectionRange(pos,pos)}
+  });
+  app.addEventListener('submit',e=>{e.preventDefault();if(sysIdx===1)chSend();else if(sysIdx===2)feSubmit()});
 }
 
 function addLog(l){
@@ -1622,6 +1882,16 @@ function countUp(el){
   if(window.ResizeObserver)new ResizeObserver(resize).observe(host);else window.addEventListener('resize',resize);
   document.addEventListener('visibilitychange',()=>{if(document.hidden&&raf){cancelAnimationFrame(raf);raf=0;}});
   new MutationObserver(()=>{readColor();draw();}).observe(root,{attributes:true,attributeFilter:['data-theme']});
+})();
+
+(function(){
+  const fl=byId('wa-float'), contact=byId('contato'), hero=document.querySelector('.hero');
+  if(!fl||!window.IntersectionObserver)return;
+  let inContact=false, inHero=true;
+  const upd=()=>fl.classList.toggle('hide',inContact||inHero);
+  new IntersectionObserver(([e])=>{inContact=e.isIntersecting;upd();},{threshold:.15}).observe(contact);
+  new IntersectionObserver(([e])=>{inHero=e.isIntersecting;upd();},{threshold:.35}).observe(hero);
+  upd();
 })();
 
 (function(){
