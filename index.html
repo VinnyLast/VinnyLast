@@ -703,6 +703,69 @@
       .divider{margin:0 1.2rem}
       .contact-inner{padding:4rem 1.2rem 4.5rem}
     }
+
+    /* Desktop keeps its layout: mobile-only pieces stay hidden */
+    .hero-mark,.hero-chips,.scroll-cue{display:none}
+
+    /* Single-column About (phones and small tablets): everything centered */
+    @media(max-width:700px){
+      .about-grid{justify-items:center;text-align:center;gap:1.6rem}
+      .about-grid>.about-body{width:100%}
+      .about-photo{width:min(300px,80%);max-width:none;margin:0 auto;border-radius:24px}
+      .about-body{display:flex;flex-direction:column;align-items:center}
+      .about-text{margin:0 auto}
+      .stats-grid{width:100%;max-width:460px;gap:10px;margin:1.6rem auto 0}
+      .stat-item{padding:16px 10px;border-radius:16px;background:var(--bg2);border:1px solid var(--border)}
+      .stat-label{font-size:12.5px}
+    }
+    /* ===== Phone layout: centered, one focal point per screen ===== */
+    @media(max-width:600px){
+      /* Hero fills the first screen, centered, with the mark as focal point */
+      .hero{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:calc(100svh - 64px);padding:2.2rem 1.25rem 4.2rem}
+      .hero::before{width:320px;height:320px;top:50%;left:50%;right:auto;margin:-210px 0 0 -160px;opacity:.07}
+      .hero::after{width:170px;height:170px;top:50%;left:50%;right:auto;margin:-135px 0 0 -85px;opacity:.12}
+      .hero-mark{display:block;width:64px;height:64px;margin-bottom:1.3rem;filter:drop-shadow(0 10px 28px #d9c07a55);animation:heroIn 1s var(--ease-out) both,markFloat 6s ease-in-out calc(var(--intro-delay) + 1s) infinite;animation-delay:var(--intro-delay),calc(var(--intro-delay) + 1s)}
+      @keyframes markFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+      .hero-top{justify-content:center;margin-bottom:1rem}
+      .hero-eyebrow{font-size:11px;letter-spacing:.2em}
+      .hero h1{font-size:clamp(2.3rem,11vw,3rem);margin-bottom:1.1rem}
+      .hero-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:1.1rem;animation:heroIn 1s var(--ease-out) both;animation-delay:calc(var(--intro-delay) + .4s)}
+      .hero-chips span{padding:5px 11px;border-radius:20px;border:1px solid var(--border2);background:var(--gold-dim);color:var(--gold);font-size:12px;font-weight:600}
+      .hero-sub{font-size:16px;margin:0 auto 1.8rem;max-width:34ch}
+      .hero-cta{flex-direction:column;width:100%;max-width:340px;gap:10px}
+      .hero-cta .btn{width:100%;justify-content:center;padding:15px 22px;font-size:15px;border-radius:12px}
+      .scroll-cue{display:flex;position:absolute;left:50%;bottom:1.1rem;width:36px;height:36px;margin-left:-18px;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--border2);color:var(--gold);font-size:18px;animation:heroIn 1s var(--ease-out) both,cueBob 2.4s ease-in-out infinite;animation-delay:calc(var(--intro-delay) + 1s),calc(var(--intro-delay) + 2s)}
+      @keyframes cueBob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+      /* Section headings centered */
+      .section-label{justify-content:center}
+      #stack>h2,#projetos>h2{text-align:center}
+
+
+      /* Stack: 3x3 grid of icon tiles */
+      .stack-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+      .stack-item{flex-direction:column;justify-content:center;text-align:center;gap:9px;padding:16px 6px;border-radius:16px}
+      .stack-icon-wrap{width:46px;height:46px;border-radius:13px}
+      .stack-logo{width:24px;height:24px}
+      .stack-name{font-size:12px;line-height:1.25}
+      .stack-role{display:none}
+
+      /* Projects: panel headers centered, captions easier to read */
+      .panel-head{justify-content:center;text-align:center}
+      .panel-title{justify-content:center}
+      .stage-tabs{justify-content:flex-start}
+      .cap-title{font-size:17px}
+
+      /* Contact: a bit more air around the WhatsApp call */
+      .contact-inner h2{font-size:clamp(2rem,9.5vw,2.6rem)}
+      .wa-card{padding:18px}
+      .contact-links{gap:10px}
+      .contact-link{flex:1 1 140px;justify-content:center}
+      footer{padding:2rem 1.25rem calc(5rem + env(safe-area-inset-bottom))}
+    }
+    @media(max-width:600px) and (prefers-reduced-motion:reduce){
+      .hero-mark,.scroll-cue,.hero-chips{animation:none}
+    }
   </style>
 </head>
 <body>
@@ -736,13 +799,16 @@
 <div class="nav-scrim" id="nav-scrim"></div>
 
 <div class="hero">
+  <svg class="hero-mark" viewBox="16 16 68 68" aria-hidden="true"><path d="M30 58 L22 50 L50 22 L78 50 L70 58" fill="none" stroke="url(#lgm)" stroke-width="5.2" stroke-linejoin="miter" stroke-miterlimit="10"/><polygon points="50,40 60,50 50,60 40,50" fill="url(#lgm)"/><polygon points="31,62 40.2,62 50,71.8 59.8,62 69,62 50,81" fill="url(#lgm)"/></svg>
     <div class="hero-top"><div class="hero-eyebrow" id="hero-eyebrow">Desenvolvedor Full-Stack</div></div>
   <h1 id="hero-h1">Sistemas que <em>funcionam</em> de verdade</h1>
+  <div class="hero-chips" id="hero-chips"><span>Sites</span><span>Sistemas</span><span>Automação no WhatsApp</span></div>
   <p class="hero-sub" id="hero-sub">Desenvolvo backends robustos, interfaces modernas e integrações completas, do banco de dados ao WhatsApp.</p>
   <div class="hero-cta">
     <button class="btn btn-primary" id="cta-proj" onclick="document.getElementById('projetos').scrollIntoView({behavior:'smooth'})">Ver projetos</button>
     <button class="btn btn-ghost" id="cta-contact" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">Entrar em contato</button>
   </div>
+  <a class="scroll-cue" href="#sobre" aria-label="Rolar para o conteúdo"><i class="ti ti-chevron-down" aria-hidden="true"></i></a>
 </div>
 
 <div class="divider reveal"></div>
@@ -900,7 +966,7 @@ const T = {
     eyebrow:"Desenvolvedor Full-Stack",
     h1:'Sistemas que <em>funcionam</em> de verdade',
     sub:"Desenvolvo backends robustos, interfaces modernas e integrações completas, do banco de dados ao WhatsApp.",
-    ctaProj:"Ver projetos",ctaContact:"Entrar em contato",
+    ctaProj:"Ver projetos",ctaContact:"Entrar em contato",chips:["Sites","Sistemas","Automação no WhatsApp"],
     labelAbout:"sobre",h2About:'Marcos <span class="grad">Vinicius</span>',
     aboutText:`Desenvolvedor full-stack. Crio <strong>sites, sistemas e automações de WhatsApp</strong> que rodam em produção, da infraestrutura ao que o usuário vê na tela. Prefiro entender a raiz de um problema e resolver com precisão a reescrever tudo sem necessidade.`,
     h2Stack:"Tecnologias em uso",
@@ -942,7 +1008,7 @@ const T = {
     eyebrow:"Full-Stack Developer",
     h1:'Systems that <em>actually work</em>',
     sub:"I build robust backends, modern interfaces and complete integrations, from the database to WhatsApp.",
-    ctaProj:"View projects",ctaContact:"Get in touch",
+    ctaProj:"View projects",ctaContact:"Get in touch",chips:["Websites","Systems","WhatsApp automation"],
     labelAbout:"about",h2About:'Marcos <span class="grad">Vinicius</span>',
     aboutText:`Full-stack developer. I build <strong>websites, systems and WhatsApp automations</strong> that run in production, from infrastructure to what the user sees on screen. I would rather understand the root of a problem and fix it precisely than rewrite everything for no reason.`,
     h2Stack:"Technologies in use",
@@ -1135,6 +1201,7 @@ function setLang(l){
   document.getElementById('hero-sub').textContent=t.sub;
   document.getElementById('cta-proj').textContent=t.ctaProj;
   document.getElementById('cta-contact').textContent=t.ctaContact;
+  document.getElementById('hero-chips').innerHTML=t.chips.map(c=>'<span>'+c+'</span>').join('');
   document.getElementById('label-about').textContent=t.labelAbout;
   document.getElementById('h2-about').innerHTML=t.h2About;
   document.getElementById('about-text').innerHTML=t.aboutText;
